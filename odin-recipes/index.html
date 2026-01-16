@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AJ's Recipes</title>
+  <style>
+    /* General Styles */
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #fffaf0;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(90deg, #ff7f50, #ff6f61);
+      color: white;
+      text-align: center;
+      padding: 50px 20px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 3rem;
+      letter-spacing: 1px;
+    }
+
+    main {
+      max-width: 1000px;
+      margin: auto;
+      padding: 40px 20px;
+    }
+
+    /* Recipes Grid */
+    ul.recipes-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 25px;
+      padding: 0;
+      list-style: none;
+      margin-top: 40px;
+    }
+
+    li.recipe-card {
+      background: #fff;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    li.recipe-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 15px 30px rgba(0,0,0,0.15);
+    }
+
+    li.recipe-card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    li.recipe-card div.content {
+      padding: 20px;
+    }
+
+    li.recipe-card h3 {
+      margin: 0;
+      font-size: 1.5rem;
+      color: #ff6f61;
+    }
+
+    li.recipe-card p {
+      margin-top: 10px;
+      font-size: 1rem;
+    }
+
+    li.recipe-card a {
+      color: #ff6f61;
+      text-decoration: none;
+    }
+
+    li.recipe-card a:hover {
+      text-decoration: underline;
+    }
+
+    /* Footer */
+    footer {
+      background: #ffd6cc;
+      text-align: center;
+      padding: 25px;
+      margin-top: 50px;
+      font-size: 0.95rem;
+    }
+
+    /* Dice Easter Egg Button */
+    button.easter-egg {
+      position: fixed;
+      bottom: 15px;
+      right: 15px;
+      font-family: "Segoe UI Emoji", "Apple Color Emoji", "Noto Color Emoji", sans-serif;
+      font-size: 2rem;
+      color: #ff6f61;
+      opacity: 0.7;
+      background: transparent;
+      border: none;
+      cursor: pointer;
+      z-index: 1000;
+      transition: opacity 0.3s, transform 0.2s;
+    }
+
+    button.easter-egg:hover {
+      opacity: 1;
+      transform: scale(1.5);
+    }
+
+    @media (max-width: 600px) {
+      header h1 { font-size: 2rem; }
+      li.recipe-card img { height: 180px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>AJ's Recipes 🍴</h1>
+</header>
+
+<main>
+  <section>
+    <h2 style="text-align:center; margin-bottom:30px;">Main Recipes</h2>
+    <ul class="recipes-list">
+      <!-- Lasagna -->
+      <li class="recipe-card">
+        <img src="images/lasagna.jpg" alt="Classic Lasagna">
+        <div class="content">
+          <h3>Classic Lasagna</h3>
+          <p>Rich, cheesy lasagna with meat sauce and melted cheese — perfect for family dinners.</p>
+          <a href="recipes/lasagna.html">View Recipe →</a>
+        </div>
+      </li>
+
+      <!-- Chicken Alfredo -->
+      <li class="recipe-card">
+        <img src="images/chicken-alfredo.jpg" alt="Chicken Alfredo">
+        <div class="content">
+          <h3>Chicken Alfredo</h3>
+          <p>Creamy fettuccine pasta with tender chicken and homemade alfredo sauce.</p>
+          <a href="recipes/chicken-alfredo.html">View Recipe →</a>
+        </div>
+      </li>
+
+      <!-- Steak Bites -->
+      <li class="recipe-card">
+        <img src="images/steak-bites.jpg" alt="Garlic Butter Steak Bites">
+        <div class="content">
+          <h3>Garlic Butter Steak Bites</h3>
+          <p>Juicy steak bites seared in rich garlic butter for a quick, flavorful meal.</p>
+          <a href="recipes/steak-bites.html">View Recipe →</a>
+        </div>
+      </li>
+    </ul>
+  </section>
+</main>
+
+<!-- Dice Easter Egg Button -->
+<button id="secretBtn" class="easter-egg">🎲</button>
+
+<footer>
+  <p>Built by AJ • The Odin Project</p>
+</footer>
+
+<!-- Confetti Script -->
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+<script>
+  // Secret Recipes Array
+  const secretRecipes = [
+    "secret-recipes/mystery-mac.html",
+    "secret-recipes/chocolate-lava-mug-cake.html",  // Updated link
+    "secret-recipes/spicy-taco.html"
+  ];
+
+  // Dice click opens random secret recipe
+  document.getElementById('secretBtn').onclick = function() {
+    confetti({ particleCount:150, spread:90, origin:{ y:0.5 } });
+    const randomSecret = secretRecipes[Math.floor(Math.random() * secretRecipes.length)];
+    setTimeout(() => { window.location.href = randomSecret; }, 500);
+  };
+</script>
+
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Spicy Taco | AJ's Secret Recipes</title>
+  <style>
+    body { margin:0; font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background:#fffaf0; color:#333; line-height:1.6; }
+    header { background: linear-gradient(90deg, #ff7f50, #ff6f61); color:white; text-align:center; padding:50px 20px; box-shadow:0 5px 15px rgba(0,0,0,0.1); }
+    header h1 { margin:0; font-size:2.5rem; }
+    header p { margin-top:10px; font-size:1.1rem; }
+    main { max-width:800px; margin:auto; padding:30px 20px; }
+    img.food { width:100%; max-width:500px; display:block; margin:20px auto; border-radius:12px; box-shadow:0 5px 15px rgba(0,0,0,0.1); }
+    h2 { color:#ff6f61; margin-top:30px; }
+    ul { list-style:none; padding-left:0; }
+    ol { padding-left:20px; }
+    li { margin:8px 0; font-size:1rem; }
+    input[type="checkbox"] { margin-right:10px; transform:scale(1.2); }
+    footer { background:#ffd6cc; text-align:center; padding:25px; margin-top:50px; font-size:0.95rem; }
+    button.backBtn { display:block; margin:20px auto 40px auto; padding:12px 25px; font-size:1rem; background:#ff6f61; color:white; border:none; border-radius:8px; cursor:pointer; transition: transform 0.2s; }
+    button.backBtn:hover { transform:scale(1.05); background:#ff856f; }
+  </style>
+</head>
+<body>
+<header>
+  <h1>Spicy Taco 🌮</h1>
+  <p>AJ's Secret Recipe</p>
+</header>
+<main>
+  <img class="food" src="../images/secret/spicy-taco.jpg" alt="Spicy Taco">
+  <button class="backBtn" onclick="window.history.back()">← Back to Home</button>
+
+  <h2>Ingredients</h2>
+  <ul>
+    <li><input type="checkbox"> 4 corn tortillas</li>
+    <li><input type="checkbox"> 1/2 lb ground beef</li>
+    <li><input type="checkbox"> 1/4 cup diced onions</li>
+    <li><input type="checkbox"> 1/4 cup diced peppers</li>
+    <li><input type="checkbox"> 2 tbsp spicy sauce</li>
+    <li><input type="checkbox"> Cheese for topping</li>
+  </ul>
+
+  <h2>Instructions</h2>
+  <ol>
+    <li>Cook ground beef with onions and peppers until browned.</li>
+    <li>Add spicy sauce and simmer for 5 minutes.</li>
+    <li>Fill tortillas with beef mixture, sprinkle with cheese.</li>
+    <li>Serve hot and enjoy!</li>
+  </ol>
+</main>
+<footer>
+  <p>Built by AJ • The Odin Project</p>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+<script>
+  window.onload = function() {
+    confetti({ particleCount:150, spread:100, origin:{ y:0.6 } });
+  }
+</script>
+</body>
+</html>

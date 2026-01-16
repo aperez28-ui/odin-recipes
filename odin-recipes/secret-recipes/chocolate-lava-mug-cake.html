@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Chocolate Lava Mug Cake | AJ's Recipes</title>
+  <style>
+    body {
+      margin:0;
+      font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background:#fffaf0;
+      color:#333;
+      line-height:1.6;
+      text-align:center;
+      padding:40px 20px;
+    }
+
+    header {
+      background: linear-gradient(90deg, #ff7f50, #ff6f61);
+      color:white;
+      padding:40px 20px;
+      border-radius:12px;
+      margin-bottom:30px;
+    }
+
+    header h1 {
+      margin:0;
+      font-size:2.5rem;
+    }
+
+    img.food {
+      width:100%;
+      max-width:400px;
+      border-radius:12px;
+      box-shadow:0 5px 15px rgba(0,0,0,0.1);
+      margin-bottom:30px;
+    }
+
+    h2 { color:#ff6f61; margin-top:30px; }
+
+    ul, ol { text-align:left; max-width:500px; margin:15px auto; padding-left:20px; }
+
+    li { margin:8px 0; font-size:1rem; }
+
+    input[type="checkbox"] { margin-right:10px; transform:scale(1.2); }
+
+    button.backBtn {
+      display:block;
+      margin:30px auto;
+      padding:12px 25px;
+      font-size:1rem;
+      background:#ff6f61;
+      color:white;
+      border:none;
+      border-radius:8px;
+      cursor:pointer;
+      transition: transform 0.2s;
+    }
+
+    button.backBtn:hover {
+      transform:scale(1.05);
+      background:#ff856f;
+    }
+
+    footer {
+      background:#ffd6cc;
+      text-align:center;
+      padding:25px;
+      margin-top:50px;
+      font-size:0.95rem;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Chocolate Lava Mug Cake 🍫</h1>
+</header>
+
+<img class="food" src="../images/secret/chocolate-lava-mug-cake.jpg" alt="Chocolate Lava Mug Cake">
+
+<button class="backBtn" onclick="window.location.href='../index.html'">← Back to Home</button>
+
+<h2>Ingredients</h2>
+<ul>
+  <li><input type="checkbox"> 4 tbsp all-purpose flour</li>
+  <li><input type="checkbox"> 4 tbsp sugar</li>
+  <li><input type="checkbox"> 2 tbsp cocoa powder</li>
+  <li><input type="checkbox"> 3 tbsp milk</li>
+  <li><input type="checkbox"> 2 tbsp vegetable oil</li>
+  <li><input type="checkbox"> 1/2 tsp vanilla extract</li>
+  <li><input type="checkbox"> 2 tbsp chocolate chips</li>
+</ul>
+
+<h2>Instructions</h2>
+<ol>
+  <li>In a microwave-safe mug, mix flour, sugar, and cocoa powder.</li>
+  <li>Add milk, oil, and vanilla; stir until smooth.</li>
+  <li>Fold in chocolate chips.</li>
+  <li>Microwave on high for 60–75 seconds, until cake rises but is still soft in the center.</li>
+  <li>Let cool 1 minute and enjoy your molten chocolate lava!</li>
+</ol>
+
+<footer>
+  <p>Built by AJ • The Odin Project</p>
+</footer>
+
+<!-- Confetti on page load -->
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+<script>
+  window.onload = function() {
+    confetti({ particleCount:150, spread:90, origin:{ y:0.5 } });
+  }
+</script>
+
+</body>
+</html>
