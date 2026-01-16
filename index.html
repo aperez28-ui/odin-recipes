@@ -4,7 +4,6 @@
   <meta charset="UTF-8">
   <title>AJ's Recipes</title>
   <style>
-    /* General Styles */
     body {
       margin: 0;
       font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
@@ -33,7 +32,6 @@
       padding: 40px 20px;
     }
 
-    /* Recipes Grid */
     ul.recipes-list {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
@@ -86,7 +84,6 @@
       text-decoration: underline;
     }
 
-    /* Footer */
     footer {
       background: #ffd6cc;
       text-align: center;
@@ -95,7 +92,6 @@
       font-size: 0.95rem;
     }
 
-    /* Dice Easter Egg Button */
     button.easter-egg {
       position: fixed;
       bottom: 15px;
@@ -134,31 +130,31 @@
     <ul class="recipes-list">
       <!-- Lasagna -->
       <li class="recipe-card">
-        <img src="images/lasagna.jpg" alt="Classic Lasagna">
+        <img src="odin-recipes/images/lasagna.jpg" alt="Classic Lasagna">
         <div class="content">
           <h3>Classic Lasagna</h3>
           <p>Rich, cheesy lasagna with meat sauce and melted cheese — perfect for family dinners.</p>
-          <a href="recipes/lasagna.html">View Recipe →</a>
+          <a href="odin-recipes/recipes/lasagna.html">View Recipe →</a>
         </div>
       </li>
 
       <!-- Chicken Alfredo -->
       <li class="recipe-card">
-        <img src="images/chicken-alfredo.jpg" alt="Chicken Alfredo">
+        <img src="odin-recipes/images/chicken-alfredo.jpg" alt="Chicken Alfredo">
         <div class="content">
           <h3>Chicken Alfredo</h3>
           <p>Creamy fettuccine pasta with tender chicken and homemade alfredo sauce.</p>
-          <a href="recipes/chicken-alfredo.html">View Recipe →</a>
+          <a href="odin-recipes/recipes/chicken-alfredo.html">View Recipe →</a>
         </div>
       </li>
 
       <!-- Steak Bites -->
       <li class="recipe-card">
-        <img src="images/steak-bites.jpg" alt="Garlic Butter Steak Bites">
+        <img src="odin-recipes/images/steak-bites.jpg" alt="Garlic Butter Steak Bites">
         <div class="content">
           <h3>Garlic Butter Steak Bites</h3>
           <p>Juicy steak bites seared in rich garlic butter for a quick, flavorful meal.</p>
-          <a href="recipes/steak-bites.html">View Recipe →</a>
+          <a href="odin-recipes/recipes/steak-bites.html">View Recipe →</a>
         </div>
       </li>
     </ul>
@@ -172,17 +168,16 @@
   <p>Built by AJ • The Odin Project</p>
 </footer>
 
-<!-- Confetti Script -->
 <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
 <script>
-  // Secret Recipes Array
+  // Secret Recipes
   const secretRecipes = [
-    "secret-recipes/mystery-mac.html",
-    "secret-recipes/chocolate-lava-mug-cake.html",  // Updated link
-    "secret-recipes/spicy-taco.html"
+    "odin-recipes/secret-recipes/mystery-mac.html",
+    "odin-recipes/secret-recipes/chocolate-lava-mug-cake.html",
+    "odin-recipes/secret-recipes/spicy-taco.html"
   ];
 
-  // Dice click opens random secret recipe
+  // Dice click → random secret recipe + confetti
   document.getElementById('secretBtn').onclick = function() {
     confetti({ particleCount:150, spread:90, origin:{ y:0.5 } });
     const randomSecret = secretRecipes[Math.floor(Math.random() * secretRecipes.length)];
